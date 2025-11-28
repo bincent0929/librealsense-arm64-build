@@ -73,3 +73,10 @@ export PYTHONPATH=$PYTHONPATH:/usr/local/lib/python3.12/dist-packages
 
 ### realsense-viewer won't start
 Make sure you have a display connected or are using X11 forwarding. The graphical viewer requires OpenGL support.
+
+Some packages also need to be installed. I need to add them to the `install.sh` script.
+
+Seems like downloading whatever is required here for building it resolves the problem:
+https://github.com/realsenseai/librealsense/blob/master/doc/installation.md
+
+I'll have to look into it.
